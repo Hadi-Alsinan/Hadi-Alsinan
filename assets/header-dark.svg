@@ -276,9 +276,9 @@
 <polygon points="204.4,284.1 217.2,291.5 204.4,298.9 191.6,291.5" fill="#5a539f" stroke="#aca9cf" stroke-opacity="0.35" stroke-width="0.6"/>
 </g>
 <g class="t" style="animation-delay:0.71s">
-<polygon points="221.4,300.6 234.2,308.0 234.2,300.7 221.4,293.4" fill="#2f2e72"/>
-<polygon points="234.2,308.0 246.9,300.6 246.9,293.4 234.2,300.7" fill="#1c1d56"/>
-<polygon points="234.2,286.0 246.9,293.4 234.2,300.7 221.4,293.4" fill="#554d9a" stroke="#aaa6cc" stroke-opacity="0.35" stroke-width="0.6"/>
+<polygon points="221.4,300.6 234.2,308.0 234.2,301.1 221.4,293.7" fill="#2f2d71"/>
+<polygon points="234.2,308.0 246.9,300.6 246.9,293.7 234.2,301.1" fill="#1c1c55"/>
+<polygon points="234.2,286.3 246.9,293.7 234.2,301.1 221.4,293.7" fill="#544c99" stroke="#aaa6cc" stroke-opacity="0.35" stroke-width="0.6"/>
 </g>
 <g class="t" style="animation-delay:0.78s">
 <polygon points="251.1,300.6 263.9,308.0 263.9,290.7 251.1,283.4" fill="#363d84"/>
