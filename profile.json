@@ -1,0 +1,49 @@
+{
+  "name": "Hadi Alsinan",
+  "tagline_lead": "Building products across",
+  "tagline": [
+    "web",
+    "mobile",
+    "cloud",
+    "AI"
+  ],
+  "subtitle": "Application Developer at IBM · Co-founder & CTO at AjelPay",
+  "api": {
+    "host": "hadi@localhost: ~/api",
+    "command": "curl -s localhost:3000/v1/me | jq",
+    "latency": "12 ms",
+    "body": {
+      "name": "Hadi Alsinan",
+      "role": "Application Developer @ IBM Consulting",
+      "building": {
+        "AjelPay": "payment collection for Saudi suppliers · co-founder & CTO"
+      },
+      "stack": [
+        "NestJS",
+        "PostgreSQL",
+        "Next.js",
+        "Flutter",
+        "Google Cloud"
+      ],
+      "open_source": [
+        "otp-bridge",
+        "shiny_button"
+      ],
+      "community": [
+        "GDSC KFUPM lead",
+        "Google CDC Eastern lead",
+        "Semicolon co-founder"
+      ],
+      "open_to": "fintech, mobile & backend collaborations"
+    }
+  },
+  "hide_languages": [
+    "C",
+    "C++",
+    "CMake",
+    "Kotlin",
+    "Objective-C",
+    "Swift",
+    "Jupyter Notebook"
+  ]
+}

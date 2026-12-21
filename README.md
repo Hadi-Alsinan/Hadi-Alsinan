@@ -1,100 +1,83 @@
-<div align="center">
-
-<img src="https://github.com/user-attachments/assets/69730cf5-03fa-4f72-b432-b148057387a1" alt="Hadi Alsinan" width="100%"/>
-
-# Hi, I'm Hadi Alsinan 👋
-
-**Application Developer at IBM · Co-founder & CTO at AjelPay**
-
-*Building scalable digital products across Web • Mobile • Cloud • AI*
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-hadi.bio-181717?style=flat-square&logo=google-chrome&logoColor=white)](https://hadi.bio)
-[![AjelPay](https://img.shields.io/badge/AjelPay-ajelpay.app-17144B?style=flat-square&logoColor=white)](https://ajelpay.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hadi--alsinan-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/hadi-alsinan)
-[![X](https://img.shields.io/badge/X-@hadi__alsinan__-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/hadi_alsinan_)
-[![TikTok](https://img.shields.io/badge/TikTok-@swehadi-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@swehadi)
-[![Discord](https://img.shields.io/badge/Discord-Join-7289DA?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/theswe)
-
-</div>
-
----
-
-## 💫 About Me
-
-- 👨‍💻 **Application Developer at IBM Consulting**, building enterprise integrations and cloud applications
-- 🚀 **Co-founder & CTO of [AjelPay](https://ajelpay.app)**, a Saudi B2B payment-collection platform that helps suppliers request, collect, and track payments from their vendors
-- 🎓 BS in Software Engineering, **KFUPM**
-- 🛠️ Day to day: **NestJS · Prisma · PostgreSQL**, plus mobile with **Flutter** and **React Native**
-- 🧪 Exploring: local LLM inference with **Ollama**
-- 🤝 Always open to collaborations on fintech, mobile, and scalable backend challenges
-
----
-
-## 🧰 Tech Stack
-
-**Languages**
-
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend & Data**
-
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![PostgreSQL](https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Web & Mobile**
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37)
-
-**Cloud, Integration & AI**
-
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Oracle Integration Cloud](https://img.shields.io/badge/Oracle_Integration_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## 🌍 Community
-
-- Led the **Google Developer Student Club** at KFUPM
-- **Google CDC Eastern Lead** and DevFest contributor
-- Co-founded and led **Semicolon**, a developer community
-- Judge at the **AMAD Hackathon** (July 2026)
-
----
-
-## 📊 GitHub Stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Hadi Alsinan. Building products across web, mobile, cloud and AI. Application Developer at IBM, co-founder and CTO at AjelPay. Below, a city skyline at night where each tower is one week of my GitHub contributions over the last year." width="100%">
+</picture>
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub metrics" width="100%"/>
+  <a href="https://ajelpay.app"><img src="https://img.shields.io/badge/AjelPay-17144B?style=for-the-badge&logoColor=white" alt="AjelPay"></a>
+  <a href="https://www.linkedin.com/in/hadi-alsinan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/hadi_alsinan_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.tiktok.com/@swehadi"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="https://discord.gg/theswe"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Hadi-Alsinan&theme=tokyonight&hide_border=false" alt="GitHub streak" width="60%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/api-dark.svg">
+  <img src="assets/api-light.svg" alt="A terminal running curl localhost:3000/v1/me piped to jq. The JSON response: name Hadi Alsinan; role Application Developer at IBM Consulting; building AjelPay, payment collection for Saudi suppliers, as co-founder and CTO; stack NestJS, PostgreSQL, Next.js, Flutter, Google Cloud; open source otp-bridge and shiny_button; community GDSC KFUPM lead, Google CDC Eastern lead, Semicolon co-founder; activity with my current streak, best streak and contributions this year; open to fintech, mobile and backend collaborations." width="100%">
+</picture>
+
+## Featured project
+
+<h3>
+  <img src="https://raw.githubusercontent.com/Hadi-Alsinan/otp-bridge/main/extension/icons/icon128.png" width="36" align="center" alt="">
+  <a href="https://github.com/Hadi-Alsinan/otp-bridge">OTP Bridge</a>: the code texted to your phone, one click away on your computer
+</h3>
+
+<p>
+  <a href="https://github.com/Hadi-Alsinan/otp-bridge/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Hadi-Alsinan/otp-bridge/ci.yml?branch=main&style=flat-square&label=tests" alt="Tests"></a>
+  <img src="https://img.shields.io/badge/Chrome%20·%20Edge%20·%20Brave%20·%20Firefox-2f6feb?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome, Edge, Brave and Firefox">
+  <img src="https://img.shields.io/badge/iPhone%20·%20Android-111111?style=flat-square&logo=apple&logoColor=white" alt="iPhone and Android">
+  <img src="https://img.shields.io/badge/Node.js-18%2B-417e38?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 18 or later">
+  <img src="https://img.shields.io/github/license/Hadi-Alsinan/otp-bridge?style=flat-square&color=59636e" alt="MIT license">
 </p>
 
-## 🏆 Trophies
+Safari's "AutoFill from iPhone", rebuilt so it doesn't need Safari or a Mac. A verification code arrives by text, and a moment later it's waiting under the code box on your computer; one click fills it in. It works with an iPhone or an Android phone, in Chrome, Edge, Brave and Firefox, on Windows, macOS and Linux.
 
-<p align="center">
-  <img src="./github-trophies.svg" alt="GitHub trophies" width="100%"/>
-</p>
+There's no account and no server in between: the phone talks to your computer directly on your own network, and codes are kept in memory for ten minutes. Codes that arrive in Gmail can be offered the same way, with no phone needed.
 
-<sub>Stats and trophies are generated daily by a GitHub Action in this repo.</sub>
+<a href="https://github.com/Hadi-Alsinan/otp-bridge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hadi-Alsinan/otp-bridge/main/docs/hero/hero-dark.gif">
+    <img src="https://raw.githubusercontent.com/Hadi-Alsinan/otp-bridge/main/docs/hero/hero.gif" alt="A text with a verification code arrives on a phone. On the computer, OTP Bridge offers the code under the website's code box, and one click fills it in." width="100%">
+  </picture>
+</a>
+
+```sh
+git clone https://github.com/Hadi-Alsinan/otp-bridge.git
+cd otp-bridge && node companion/cli.js
+```
+
+The dashboard that opens walks you through adding the extension and connecting your phone, in about five minutes · [Set up](https://github.com/Hadi-Alsinan/otp-bridge#set-up) · [How it works](https://github.com/Hadi-Alsinan/otp-bridge#how-it-works) · [Privacy and security](https://github.com/Hadi-Alsinan/otp-bridge#privacy-and-security)
+
+## Community
+
+**Google developer community, Saudi Arabia** · Eastern lead with Google CDC: DevFest, meetups and workshops<br>
+**Google Developer Student Clubs** · led the KFUPM chapter (2022–23), then co-facilitated 42 GDSCs across Saudi Arabia<br>
+**Semicolon** · co-founded and led a developer community (2021–23)<br>
+**AMAD Hackathon** · judge, July 2026
+
+## Tech stack
+
+**Backend** · NestJS, Node.js, Express, PostgreSQL, Prisma, Supabase, Firebase<br>
+<img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,postgres,prisma,supabase,firebase" height="36" alt="NestJS, Node.js, Express, PostgreSQL, Prisma, Supabase, Firebase">
+
+**Web** · TypeScript, JavaScript, React, Next.js, Tailwind CSS<br>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css" height="36" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS">
+
+**Mobile** · Flutter, Dart, React Native, Expo<br>
+<img src="https://skillicons.dev/icons?i=flutter,dart,react" height="36" alt="Flutter, Dart, React Native">
+
+**Cloud & AI** · Google Cloud, Azure, Oracle Integration Cloud, Ollama for local LLMs<br>
+<img src="https://skillicons.dev/icons?i=gcp,azure" height="36" alt="Google Cloud, Azure">
+
+**Also** · Python, Java, Unity, Postman<br>
+<img src="https://skillicons.dev/icons?i=py,java,unity,postman" height="36" alt="Python, Java, Unity, Postman">
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="GitHub activity: all-time and this year's contributions, current and longest streak, contributions per month for the last 12 months, and languages in public repos" width="100%">
+</picture>
+
+<sub>Drawn from the GitHub API and refreshed every day by a <a href=".github/workflows/profile-cards.yml">workflow in this repo</a>.</sub>
