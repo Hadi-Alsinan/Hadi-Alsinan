@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="372" viewBox="0 0 840 372" role="img" aria-labelledby="t d">
 <title id="t">GitHub activity for Hadi-Alsinan</title>
-<desc id="d">3,430 contributions since 2021, 2,353 in 2026. Current streak 12 days, longest 42 days. Contributions per month: Jan 2026 8, Feb 2026 4, Mar 2026 66, Apr 2026 99, May 2026 5, Jun 2026 6, Jul 2026 3, Aug 2026 347, Sep 2026 500, Oct 2026 236, Nov 2026 458, Dec 2026 621. Languages: JavaScript 54.9%, Rust 13.5%, HTML 13.2%, Dart 10.5%, Python 4.1%, CSS 3.1%, Other 0.8%.</desc>
+<desc id="d">3,430 contributions since 2021, 0 in 2027. Current streak 0 days, longest 42 days. Contributions per month: Feb 2026 4, Mar 2026 66, Apr 2026 99, May 2026 5, Jun 2026 6, Jul 2026 3, Aug 2026 347, Sep 2026 500, Oct 2026 236, Nov 2026 458, Dec 2026 621, Jan 2027 0. Languages: JavaScript 54.9%, Rust 13.5%, HTML 13.2%, Dart 10.5%, Python 4.1%, CSS 3.1%, Other 0.8%.</desc>
 <style>text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;fill:#1f2328}.m{fill:#59636e}.num{font-variant-numeric:tabular-nums}</style>
 <rect x="0.5" y="0.5" width="839" height="371" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="28.0" y="50" font-size="13" class="m">All-time contributions</text>
 <text x="28.0" y="88" font-size="32" font-weight="600" letter-spacing="-0.5">3,430</text>
 <text x="28.0" y="110" font-size="12" class="m">since 2021</text>
 <line x1="224.0" y1="32" x2="224.0" y2="112" stroke="#eaeef2"/>
-<text x="244.0" y="50" font-size="13" class="m">Contributions in 2026</text>
-<text x="244.0" y="88" font-size="32" font-weight="600" letter-spacing="-0.5">2,353</text>
+<text x="244.0" y="50" font-size="13" class="m">Contributions in 2027</text>
+<text x="244.0" y="88" font-size="32" font-weight="600" letter-spacing="-0.5">0</text>
 <text x="244.0" y="110" font-size="12" class="m">so far this year</text>
 <line x1="420.0" y1="32" x2="420.0" y2="112" stroke="#eaeef2"/>
 <text x="440.0" y="50" font-size="13" class="m">Current streak</text>
-<text x="440.0" y="88" font-size="32" font-weight="600" letter-spacing="-0.5">12<tspan font-size="16" font-weight="400" class="m"> days</tspan></text>
-<text x="440.0" y="110" font-size="12" class="m">since Dec 19</text>
+<text x="440.0" y="88" font-size="32" font-weight="600" letter-spacing="-0.5">0<tspan font-size="16" font-weight="400" class="m"> days</tspan></text>
+<text x="440.0" y="110" font-size="12" class="m">No active streak</text>
 <line x1="616.0" y1="32" x2="616.0" y2="112" stroke="#eaeef2"/>
 <text x="636.0" y="50" font-size="13" class="m">Longest streak</text>
 <text x="636.0" y="88" font-size="32" font-weight="600" letter-spacing="-0.5">42<tspan font-size="16" font-weight="400" class="m"> days</tspan></text>
-<text x="636.0" y="110" font-size="12" class="m">Aug 20 – Sep 30</text>
+<text x="636.0" y="110" font-size="12" class="m">Aug 20 – Sep 30, 2026</text>
 <line x1="28" y1="136" x2="812" y2="136" stroke="#eaeef2"/>
 <text x="28" y="168" font-size="14" font-weight="600">Contributions per month</text>
 <text x="28" y="186" font-size="12" class="m">Last 12 months</text>
@@ -28,30 +28,29 @@
 <line x1="72" y1="214.0" x2="480" y2="214.0" stroke="#eaeef2"/>
 <text x="64" y="218.0" font-size="11" text-anchor="end" class="m num">1,000</text>
 <path d="M79.0,318.0 V318.0 Q79.0,316.0 81.0,316.0 H97.0 Q99.0,316.0 99.0,318.0 V318.0 Z" fill="#257de0"/>
-<text x="89.0" y="336" font-size="11" text-anchor="middle" class="m">Jan</text>
-<path d="M113.0,318.0 V318.0 Q113.0,316.0 115.0,316.0 H131.0 Q133.0,316.0 133.0,318.0 V318.0 Z" fill="#257de0"/>
-<text x="123.0" y="336" font-size="11" text-anchor="middle" class="m">Feb</text>
-<path d="M147.0,318.0 V315.1 Q147.0,311.1 151.0,311.1 H163.0 Q167.0,311.1 167.0,315.1 V318.0 Z" fill="#257de0"/>
-<text x="157.0" y="336" font-size="11" text-anchor="middle" class="m">Mar</text>
-<path d="M181.0,318.0 V311.7 Q181.0,307.7 185.0,307.7 H197.0 Q201.0,307.7 201.0,311.7 V318.0 Z" fill="#257de0"/>
-<text x="191.0" y="336" font-size="11" text-anchor="middle" class="m">Apr</text>
+<text x="89.0" y="336" font-size="11" text-anchor="middle" class="m">Feb</text>
+<path d="M113.0,318.0 V315.1 Q113.0,311.1 117.0,311.1 H129.0 Q133.0,311.1 133.0,315.1 V318.0 Z" fill="#257de0"/>
+<text x="123.0" y="336" font-size="11" text-anchor="middle" class="m">Mar</text>
+<path d="M147.0,318.0 V311.7 Q147.0,307.7 151.0,307.7 H163.0 Q167.0,307.7 167.0,311.7 V318.0 Z" fill="#257de0"/>
+<text x="157.0" y="336" font-size="11" text-anchor="middle" class="m">Apr</text>
+<path d="M181.0,318.0 V318.0 Q181.0,316.0 183.0,316.0 H199.0 Q201.0,316.0 201.0,318.0 V318.0 Z" fill="#257de0"/>
+<text x="191.0" y="336" font-size="11" text-anchor="middle" class="m">May</text>
 <path d="M215.0,318.0 V318.0 Q215.0,316.0 217.0,316.0 H233.0 Q235.0,316.0 235.0,318.0 V318.0 Z" fill="#257de0"/>
-<text x="225.0" y="336" font-size="11" text-anchor="middle" class="m">May</text>
+<text x="225.0" y="336" font-size="11" text-anchor="middle" class="m">Jun</text>
 <path d="M249.0,318.0 V318.0 Q249.0,316.0 251.0,316.0 H267.0 Q269.0,316.0 269.0,318.0 V318.0 Z" fill="#257de0"/>
-<text x="259.0" y="336" font-size="11" text-anchor="middle" class="m">Jun</text>
-<path d="M283.0,318.0 V318.0 Q283.0,316.0 285.0,316.0 H301.0 Q303.0,316.0 303.0,318.0 V318.0 Z" fill="#257de0"/>
-<text x="293.0" y="336" font-size="11" text-anchor="middle" class="m">Jul</text>
-<path d="M317.0,318.0 V285.9 Q317.0,281.9 321.0,281.9 H333.0 Q337.0,281.9 337.0,285.9 V318.0 Z" fill="#257de0"/>
-<text x="327.0" y="336" font-size="11" text-anchor="middle" class="m">Aug</text>
-<path d="M351.0,318.0 V270.0 Q351.0,266.0 355.0,266.0 H367.0 Q371.0,266.0 371.0,270.0 V318.0 Z" fill="#257de0"/>
-<text x="361.0" y="336" font-size="11" text-anchor="middle" class="m">Sep</text>
-<path d="M385.0,318.0 V297.5 Q385.0,293.5 389.0,293.5 H401.0 Q405.0,293.5 405.0,297.5 V318.0 Z" fill="#257de0"/>
-<text x="395.0" y="336" font-size="11" text-anchor="middle" class="m">Oct</text>
-<path d="M419.0,318.0 V274.4 Q419.0,270.4 423.0,270.4 H435.0 Q439.0,270.4 439.0,274.4 V318.0 Z" fill="#257de0"/>
-<text x="429.0" y="336" font-size="11" text-anchor="middle" class="m">Nov</text>
-<path d="M453.0,318.0 V257.4 Q453.0,253.4 457.0,253.4 H469.0 Q473.0,253.4 473.0,257.4 V318.0 Z" fill="#257de0"/>
-<text x="463.0" y="336" font-size="11" text-anchor="middle" class="m">Dec</text>
-<text x="463.0" y="246.4" font-size="11" font-weight="600" text-anchor="middle" class="num">621</text>
+<text x="259.0" y="336" font-size="11" text-anchor="middle" class="m">Jul</text>
+<path d="M283.0,318.0 V285.9 Q283.0,281.9 287.0,281.9 H299.0 Q303.0,281.9 303.0,285.9 V318.0 Z" fill="#257de0"/>
+<text x="293.0" y="336" font-size="11" text-anchor="middle" class="m">Aug</text>
+<path d="M317.0,318.0 V270.0 Q317.0,266.0 321.0,266.0 H333.0 Q337.0,266.0 337.0,270.0 V318.0 Z" fill="#257de0"/>
+<text x="327.0" y="336" font-size="11" text-anchor="middle" class="m">Sep</text>
+<path d="M351.0,318.0 V297.5 Q351.0,293.5 355.0,293.5 H367.0 Q371.0,293.5 371.0,297.5 V318.0 Z" fill="#257de0"/>
+<text x="361.0" y="336" font-size="11" text-anchor="middle" class="m">Oct</text>
+<path d="M385.0,318.0 V274.4 Q385.0,270.4 389.0,270.4 H401.0 Q405.0,270.4 405.0,274.4 V318.0 Z" fill="#257de0"/>
+<text x="395.0" y="336" font-size="11" text-anchor="middle" class="m">Nov</text>
+<path d="M419.0,318.0 V257.4 Q419.0,253.4 423.0,253.4 H435.0 Q439.0,253.4 439.0,257.4 V318.0 Z" fill="#257de0"/>
+<text x="429.0" y="336" font-size="11" text-anchor="middle" class="m">Dec</text>
+<text x="429.0" y="246.4" font-size="11" font-weight="600" text-anchor="middle" class="num">621</text>
+<text x="463.0" y="336" font-size="11" text-anchor="middle" class="m">Jan</text>
 <text x="528" y="168" font-size="14" font-weight="600">Languages</text>
 <text x="528" y="186" font-size="12" class="m">By code size in public repos</text>
 <clipPath id="bar"><rect x="528" y="206" width="284" height="8" rx="4"/></clipPath>
@@ -85,5 +84,5 @@
 <circle cx="683.0" cy="291.5" r="4.5" fill="#afb8c1"/>
 <text x="695.0" y="296" font-size="13">Other</text>
 <text x="812.0" y="296" font-size="12" text-anchor="end" class="m num">&lt;1%</text>
-<text x="812" y="354" font-size="11" text-anchor="end" class="m">Updated Dec 31, 2026</text>
+<text x="812" y="354" font-size="11" text-anchor="end" class="m">Updated Jan 1, 2027</text>
 </svg>
